@@ -14,11 +14,12 @@ Macros are to be named using `ALL_CAPITAL_LETTERS`.
 
 ### Modules
 
-As mentioned, our code is divided into modules.
+The code is to be divided into modules.
 
 A module is named in camel case in the folder structure.
 A module must consist of a simple directory in the ./src/ directory, but can contain multiple sub-directories and .h and .c files.
 
+Each function, struct and global variable within a module that should be visible to other modules must be prefixed with the module name and an undescore `_`.
 
 ## Code details
 
