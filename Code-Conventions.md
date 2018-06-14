@@ -12,7 +12,7 @@ Structs are to be named using `PascalCase`
 
 Macros are to be named using `ALL_CAPITAL_LETTERS`.
 
-### Modules
+## Modules
 
 The code is to be divided into modules.
 
@@ -21,14 +21,12 @@ A module must consist of a simple directory in the ./src/ directory, but can con
 
 Each function, struct and global variable within a module that should be visible to other modules must be prefixed with the module name and an undescore `_`.
 
-## Code details
-
-### Functions
+## Functions
 
 Functions should have clear concise names, usually a function should be verb.
 However, in order to 
 
-### Structs
+## Structs
 
 In order to keep the initialization and referencing to structs as simple as possible, typedef'ing should be used whenever possible.
 This can be done in the following fashion:
@@ -38,3 +36,5 @@ typedef struct _StructA {
     int varB;
 } StructA;
 ```
+
+
