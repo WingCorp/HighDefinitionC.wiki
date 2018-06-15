@@ -1,5 +1,3 @@
-# Code Conventions
-
 Code conventions are a very important and serious matter.
 WingCorp is also filled with very important and very, very serious people.
 Therefore, it is only fitting that we embrace a clearly defined set of coding conventions
