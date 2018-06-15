@@ -8,12 +8,13 @@ The PBS currently takes two parameters: a path to a .c-file containing a main-fu
 It requires python3 in order to run.
 The PBS can be run with bash using the command `python3 build_c.py <main file> <output path>`.
 The result of running this command is a binary located at the output-path.
+Currently, the PBS uses the gcc compiler, along with the compiler-flag `-Wall` which enables all warnings.
 
 ## Inner workings
 
 The PBS consists of simply the build_c.py file in the root of our project.
 This file contains 75 lines of python code.
-The code currently reads through the given .c-file marked as main and gathers the paths to that file's dependencies.
+The code currently reads through the given .c-file marked as main and gathers the paths to that file's dependencies. The dependencies of these dependencies are then added and this process is recursively repeated until we've added all the dependencies.
 Once all dependencies have been gathered, the build order is created by adding the source-files' dependencies in post-order.
 
 ## Possible expansions
