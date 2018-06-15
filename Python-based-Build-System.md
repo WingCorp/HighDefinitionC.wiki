@@ -1,5 +1,3 @@
-# Python-based Build System
-
 > "I'm never writing another goddarn make-file!" - Jon V. Tøttrup, June 2018
 
 The PBS offers a different kind of flexibility that a make file does not: the PBS is able to dynamically determine the build-order for our C project, based on the executable we want to build. Since every test-module must be compiled to a single individual program, a make file would end up being rather elaborate. This is not a problem when using the PBS.
